@@ -2,6 +2,24 @@
 
 A lightweight, open-source developer productivity toolkit designed to simplify everyday development tasks.
 
+## 🚀 Getting Started
+
+The first available tool is the JSON Formatter & Validator. It runs entirely in your browser.
+
+```bash
+npm install
+npm run dev
+```
+
+Use the Format, Validate, and Minify actions to process JSON. Load sample data to explore the tool, or copy formatted output to your clipboard.
+
+## 🧪 Development
+
+```bash
+npm test
+npm run build
+```
+
 ## 🎯 Our Mission
 
 DevBuddy aims to bring frequently used developer utilities into one accessible platform, reducing the need to switch between multiple websites and tools.
